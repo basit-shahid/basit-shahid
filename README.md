@@ -31,7 +31,7 @@ Building with Laravel and PHP. Thinking in data structures, objects, and systems
 
 ## About
 
-I'm **Basit**, a software engineering student based in **Lahore, Pakistan**. I enjoy turning a problem into a clear model, writing the logic behind it, and shaping it into something people can use.
+I'm **Abdul Basit Shahid**, a software engineering student based in **Lahore, Pakistan**. I enjoy turning a problem into a clear model, writing the logic behind it, and shaping it into something people can use.
 
 My focus is **backend and full-stack development with Laravel and PHP**, alongside a steady practice of **C++, Java, and data structures and algorithms**. I'm interested in how good software fits together: its architecture, its interfaces, and the decisions that make it easier to maintain.
 
