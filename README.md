@@ -168,6 +168,6 @@ Have a project in mind, a problem to work through, or an open-source idea? I'd l
 
 <div align="center">
 
-<sub><strong>ABDUL BASIT SHAHID</strong> &nbsp; / &nbsp; Lahore, Pakistan &nbsp; / &nbsp;</sub>
+<sub><strong>ABDUL BASIT SHAHID</strong> &nbsp; / &nbsp; Lahore, Pakistan &nbsp;</sub>
 
 </div>
